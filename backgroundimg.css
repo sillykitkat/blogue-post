@@ -1,21 +1,66 @@
-   CUSTOM PAGE BACKGROUND
-================================= */
-
-/* Main desktop background */
-@media screen and (min-width: 801px) {
-    body {
-        background-image: url("<img src="https://i.img-den.com/1232/neige.jpg">") !important;
-        background-position: center center !important;
-        background-repeat: no-repeat !important;
-        background-attachment: fixed !important;
-        background-size: cover !important;
-    }
+<style>
+.star-container {
+  position: relative;
+  max-width: 700px;
+  min-height: 450px;
+  margin: auto;
+  overflow: hidden;
+  background: #202333;
+  color: white;
+  border-radius: 15px;
 }
 
-/* Background overlay */
-html:not(.nolayout) body:after {
-    background-image: url("<img src="https://i.img-den.com/1232/neige.jpg">") !important;
-    background-position: center center !important;
-    background-repeat: no-repeat !important;
-    background-size: cover !important;
+/* BACKGROUND IMAGE */
+.background {
+  position: absolute;
+  inset: 0;
+  background-image: url("YOUR-IMAGE-URL-HERE");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.65;
 }
+
+/* MOVING STARS */
+.stars {
+  position: absolute;
+  inset: -100px;
+  pointer-events: none;
+  background-image:
+    radial-gradient(white 1px, transparent 2px),
+    radial-gradient(#d9c8ff 1px, transparent 2px),
+    radial-gradient(#ffffff 1px, transparent 2px);
+  background-size: 80px 80px, 120px 120px, 170px 170px;
+  background-position: 0 0, 40px 50px, 80px 20px;
+  animation: starMove 15s linear infinite;
+}
+
+@keyframes starMove {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(100px);
+  }
+}
+
+/* TEXT CONTENT */
+.content {
+  position: relative;
+  z-index: 2;
+  padding: 35px;
+  text-align: center;
+}
+
+.content h1 {
+  color: #f1e4ff;
+  text-shadow: 0 0 8px #c9aaff;
+}
+
+.text-box {
+  background: rgba(25, 25, 40, 0.8);
+  border: 1px solid #d9c8ff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 25px;
+}
+</style>
