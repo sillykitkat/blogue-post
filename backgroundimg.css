@@ -1,0 +1,21 @@
+   CUSTOM PAGE BACKGROUND
+================================= */
+
+/* Main desktop background */
+@media screen and (min-width: 801px) {
+    body {
+        background-image: url("<img src="https://i.img-den.com/1232/neige.jpg">") !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+        background-attachment: fixed !important;
+        background-size: cover !important;
+    }
+}
+
+/* Background overlay */
+html:not(.nolayout) body:after {
+    background-image: url("<img src="https://i.img-den.com/1232/neige.jpg">") !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+}
